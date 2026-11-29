@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import styles from "./AlbumPage.module.css";
 
-const ReviewItem = ({ review }) => {
+export const ReviewItem = ({ review }) => {
   const [userVote, setUserVote] = useState(0);
   const baseVotes = review.votes || 0;
 
