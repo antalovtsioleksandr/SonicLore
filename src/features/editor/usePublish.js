@@ -17,7 +17,7 @@ export const usePublish = () => {
       if (!response.ok) throw new Error("Помилка збереження");
 
       await new Promise((resolve) => setTimeout(resolve, 1000));
-      navigate("/catalog");
+      navigate(`/catalog/${articleData.albumId}`);
     } catch (error) {
       console.error("Помилка:", error);
       navigate("/catalog");
